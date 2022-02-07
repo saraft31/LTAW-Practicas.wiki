@@ -23,3 +23,4 @@ Adjuntar portada:
 ## Prácticas
 ## Enlaces
 ## Licencias
+![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
