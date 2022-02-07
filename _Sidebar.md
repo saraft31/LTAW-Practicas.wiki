@@ -1,6 +1,5 @@
-Situar aquí enlace a la práctica principal
-
-* Práctica 0
+> [Página Principal](https://github.com/saraft31/LTAW-Practicas/wiki)
+* [Práctica 0 ](https://github.com/saraft31/LTAW-Practicas/wiki)
 * Práctica 1
 * Práctica 2
 * Práctica 3
