@@ -4,10 +4,10 @@ Esto es un texto para la wiki (Markdow temas de documentación técnica)
 
 **este texto es en negrita**
 
-![](https://raw.githubusercontent.com/saraft31/LTAW-Practicas/main/P0/Ejercicio2-img1.gif)
-
 Esta es mi wiki
 Adjuntar portada:
+
+![](https://raw.githubusercontent.com/saraft31/LTAW-Practicas/main/P0/L2/portada.png)
 
 ![](https://media.giphy.com/media/QYkX9IMHthYn0Y3pcG/giphy.gif)
 
@@ -18,7 +18,7 @@ Adjuntar portada:
 4. [Enlaces](https://github.com/saraft31/LTAW-Practicas/wiki#enlaces)
 5. [Licencias](https://github.com/saraft31/LTAW-Practicas/wiki#licencias)
 
-## Cv
+## CV
 ## Descripción Técnica
 ## Prácticas
 1. Práctica 0 
