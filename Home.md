@@ -21,6 +21,12 @@ Adjuntar portada:
 ## Cv
 ## Descripción Técnica
 ## Prácticas
+1. Práctica 0 
+2. Práctica 1
+3. Práctica 2
+4. Práctica 3
+5. Práctica 4
+6. Práctica 5
 ## Enlaces
 ## Licencias
 ![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
