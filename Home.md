@@ -14,9 +14,9 @@ Adjuntar portada:
 ### ÍNDICE 
 1. [CV](https://github.com/saraft31/LTAW-Practicas/wiki/Home/_edit#cv)
 2. [Descripción Técnica](https://github.com/saraft31/LTAW-Practicas/wiki/Home/_edit#descripci%C3%B3n-t%C3%A9cnica)
-3. Prácticas
-4. Enlaces
-5. Licencias
+3. [Prácticas](https://github.com/saraft31/LTAW-Practicas/wiki#pr%C3%A1cticas)
+4. [Enlaces](https://github.com/saraft31/LTAW-Practicas/wiki/Home/_edit#enlaces)
+5. [Licencias](https://github.com/saraft31/LTAW-Practicas/wiki/Home/_edit#licencias)
 
 ## Cv
 ## Descripción Técnica
