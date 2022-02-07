@@ -12,7 +12,7 @@ Adjuntar portada:
 ![](https://media.giphy.com/media/QYkX9IMHthYn0Y3pcG/giphy.gif)
 
 ### ÍNDICE 
-1. [CV](https://github.com/saraft31/LTAW-Practicas/wiki/Home/_edit#cv)
+1. [CV](https://github.com/saraft31/LTAW-Practicas/wiki#cv)
 2. [Descripción Técnica](https://github.com/saraft31/LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica)
 3. [Prácticas](https://github.com/saraft31/LTAW-Practicas/wiki#pr%C3%A1cticas)
 4. [Enlaces](https://github.com/saraft31/LTAW-Practicas/wiki#enlaces)
