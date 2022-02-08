@@ -1,7 +1,6 @@
 **Welcome to the LTAW-Practicas wiki!**
 
 ![](https://raw.githubusercontent.com/saraft31/LTAW-Practicas/main/P0/L2/portada.png)
-
 ![](https://media.giphy.com/media/QYkX9IMHthYn0Y3pcG/giphy.gif)
 
 ### ÍNDICE 
