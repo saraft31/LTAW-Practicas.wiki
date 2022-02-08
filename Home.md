@@ -11,7 +11,9 @@
 5. [Licencias](https://github.com/saraft31/LTAW-Practicas/wiki#licencias)
 
 ## CV
+Hola, soy Sara fernández Torres estudiante de Ingeniería en Sistemas Audiovisuales y Multimedia cursando actualmente Laboratorio de Tecnologías Audiovisuales en la red.
 ## Descripción Técnica
+
 ## Prácticas
 1. Práctica 0 
 2. Práctica 1
