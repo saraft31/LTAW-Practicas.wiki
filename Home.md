@@ -11,9 +11,14 @@
 5. [Licencias](https://github.com/saraft31/LTAW-Practicas/wiki#licencias)
 
 ## CV
-Hola, soy Sara fernández Torres estudiante de Ingeniería en Sistemas Audiovisuales y Multimedia cursando actualmente Laboratorio de Tecnologías Audiovisuales en la red.
+Hola, soy Sara Fernández Torres estudiante de Ingeniería en Sistemas Audiovisuales y Multimedia cursando actualmente Laboratorio de Tecnologías Audiovisuales en la red.
 ## Descripción Técnica
-
+Para la realización de mis prácticas he utilizado:
+|    Ordenador   |   Procesador   | Sist. Opertivo | Soporte Linux |
+|----------------|----------------|----------------|---------------|
+| Lenovo ideapad |  intel core i7 |   Windows 10   | Aceso VCN Web |
+|----------------|----------------|----------------|---------------|
+|![](https://raw.githubusercontent.com/saraft31/LTAW-Practicas/main/P0/lenovo-laptop-ideapad-310-14-hero.webp)
 ## Prácticas
 1. [Práctica 0](https://github.com/saraft31/LTAW-Practicas/tree/main/P0) 
 2. [Práctica 1](https://github.com/saraft31/LTAW-Practicas/tree/main/P1)
