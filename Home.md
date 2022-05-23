@@ -17,7 +17,6 @@ Para la realización de mis prácticas he utilizado:
 |    Ordenador   |   Procesador   | Sist. Opertivo | Soporte Linux |
 |----------------|----------------|----------------|---------------|
 | Lenovo ideapad |  intel core i7 |   Windows 10   | Aceso VCN Web |
-
 |![](https://raw.githubusercontent.com/saraft31/LTAW-Practicas/main/P0/lenovo-laptop-ideapad-310-14-hero.webp)|![](https://github.com/saraft31/LTAW-Practicas/blob/main/P0/7th-gen-intel-core-i7-bad.webp)|![](https://github.com/saraft31/LTAW-Practicas/blob/main/P0/wndw.png)|![](https://github.com/saraft31/LTAW-Practicas/blob/main/P0/vnc.jpeg)
 
 ## Prácticas
