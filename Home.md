@@ -28,6 +28,7 @@ Para la realización de mis prácticas he utilizado:
 
 ## Enlaces
 Enlace a mi cuenta de github :) 
+
 [![](https://github.com/saraft31/LTAW-Practicas/blob/main/P0/logo.png)](https://github.com/saraft31)
 ## Licencias
 ![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
