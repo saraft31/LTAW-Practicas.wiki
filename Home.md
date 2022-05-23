@@ -15,7 +15,7 @@ Hola, soy Sara fernández Torres estudiante de Ingeniería en Sistemas Audiovisu
 ## Descripción Técnica
 
 ## Prácticas
-1. Práctica 0 
+1. [Práctica 0](https://github.com/saraft31/LTAW-Practicas/tree/main/P0) 
 2. Práctica 1
 3. Práctica 2
 4. Práctica 3
