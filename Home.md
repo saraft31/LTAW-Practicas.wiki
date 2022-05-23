@@ -16,11 +16,11 @@ Hola, soy Sara fernández Torres estudiante de Ingeniería en Sistemas Audiovisu
 
 ## Prácticas
 1. [Práctica 0](https://github.com/saraft31/LTAW-Practicas/tree/main/P0) 
-2. Práctica 1
-3. Práctica 2
-4. Práctica 3
-5. Práctica 4
-6. Práctica 5
+2. [Práctica 1](https://github.com/saraft31/LTAW-Practicas/tree/main/P1)
+3. [Práctica 2](https://github.com/saraft31/LTAW-Practicas/tree/main/P2)
+4. [Práctica 3](https://github.com/saraft31/LTAW-Practicas/tree/main/P3)
+5. [Práctica 4](https://github.com/saraft31/LTAW-Practicas/tree/main/P4)
+
 ## Enlaces
 ## Licencias
 ![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
